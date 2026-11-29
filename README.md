@@ -6,7 +6,9 @@ Fully documented as a blog series: [Websockets Unlocked](https://raunakgurud.has
 
 ## Demo
 
-[Loom walkthrough](https://www.loom.com/share/670c2a7c6ca045d5a40b080903d44132) · [Live](https://realtimeio.vercel.app)
+[![Watch the demo](https://cdn.loom.com/sessions/thumbnails/670c2a7c6ca045d5a40b080903d44132-with-play.gif)](https://www.loom.com/share/670c2a7c6ca045d5a40b080903d44132)
+
+[Live app](https://realtimeio.vercel.app)
 
 ## Stack
 
