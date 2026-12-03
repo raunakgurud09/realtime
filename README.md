@@ -65,7 +65,7 @@ sequenceDiagram
     API->>DB: save message, update chat.lastMessage
     DB-->>API: message with sender details
     loop every participant except the sender
-        API->>IO: emit "messageReceived" to room <userId>
+        API->>IO: emit "messageReceived" to that user's room
     end
     IO-->>B: messageReceived
     API-->>A: 201 Created
