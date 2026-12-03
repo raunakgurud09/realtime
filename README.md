@@ -12,7 +12,7 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
-[Live App](https://realtimeio.vercel.app) · [Blog Series](https://raunakgurud.hashnode.dev/series/websockets-unlocked)
+[Live App](https://realtimeio.vercel.app) · [Blog Series](https://raunakgurud.vercel.app/blog/2024-01-15-websockets)
 
 </div>
 
